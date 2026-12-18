@@ -1,0 +1,55 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#17130b">
+<title>My Friend</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#100e09;color:#f5e7c0;font-family:Arial,sans-serif}
+header{background:#211b0e;padding:22px;text-align:center;border-bottom:2px solid #b58b32}
+.logo{font-size:30px;font-weight:bold;color:#d6ad50}
+.sub{color:#c5b58c;font-size:13px;margin-top:7px}
+main{max-width:480px;margin:auto;padding:20px}
+input{width:100%;padding:15px;margin:10px 0;background:#211d13;border:1px solid #9c792d;border-radius:10px;color:white;font-size:16px}
+button{background:#bd963e;color:#17130b;border:0;border-radius:10px;padding:14px;width:100%;font-size:17px;font-weight:bold;margin-top:12px}
+h2{color:#d6ad50}
+.chat{padding:17px;margin:12px 0;background:#211d13;border:1px solid #59451e;border-radius:12px}
+.chat b{color:#e6c46f}
+.chat p{color:#bdb39b;margin-bottom:0}
+#home{display:none}
+</style>
+</head>
+<body>
+<header>
+<div class="logo">✦ MY FRIEND ✦</div>
+<div class="sub">تواصل مع أصدقائك في مكان واحد</div>
+</header>
+<main>
+<section id="login">
+<h2>مرحباً بك في My Friend</h2>
+<p>ابدأ رحلتك مع أصدقائك</p>
+<input id="phone" type="tel" placeholder="أدخل رقم هاتفك">
+<button onclick="login()">دخول</button>
+</section>
+<section id="home">
+<h2>أهلاً بك في My Friend 👋</h2>
+<input placeholder="ابحث عن صديق...">
+<h2>المحادثات</h2>
+<div class="chat"><b>أحمد</b><p>أهلاً، عامل إيه؟</p></div>
+<div class="chat"><b>محمد</b><p>صباح الخير 🌹</p></div>
+<div class="chat"><b>الأصدقاء</b><p>مرحباً بك في مجموعتنا</p></div>
+</section>
+</main>
+<script>
+function login(){
+let p=document.getElementById('phone').value.trim();
+if(p.length<8){alert('من فضلك أدخل رقم هاتف صحيح');return;}
+document.getElementById('login').style.display='none';
+document.getElementById('home').style.display='block';
+}
+</script>
+</body>
+</html>
